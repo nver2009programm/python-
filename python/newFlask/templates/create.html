@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block title %}
+
+dobavlenie zapisi
+
+{% endblock %}
+
+{% block body %}
+<h1>Dobavlenie zapisi</h1>
+<form method="post" class="form-control">
+    <input type="text" name="title" placeholder="zagolovok" class="form-control">
+    <input type="text" name="text" placeholder="vvedite text statii" class="form-control">
+    <button class="btn btn-success" type="submit">dobavit</button>
+</form>
+
+{% endblock %}
+
